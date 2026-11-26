@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/Gruver87">
+    <img src="https://raw.githubusercontent.com/Gruver87/Gruver87/main/assets/card-dup-protocol.png" alt="dup-protocol — Hybrid Rust+Python L1 Industrial Pin" width="880" />
+  </a>
+</p>
+
 # DUP Protocol — industrial pin (DUP Labs)
 
 ![DUP Protocol — industrial pin](docs/assets/repo-banner.svg)
