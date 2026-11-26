@@ -118,12 +118,9 @@ fn is_public_v4(v4: Ipv4Addr) -> bool {
     if v4.is_private() {
         return false;
     }
-    // 100.64/10 CGNAT
+    // 100.64/10 CGNAT (RFC 6598) is shared address space, not a public peer address.
     let o = v4.octets();
-    if o[0] == 100 && (o[1] & 0xc0) == 64 {
-        return false;
-    }
-    true
+    !(o[0] == 100 && (o[1] & 0xc0) == 64)
 }
 
 fn is_public_v6(v6: Ipv6Addr) -> bool {
@@ -537,4 +534,21 @@ pub fn register(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(p2p_ip_is_public, m)?)?;
     m.add_function(wrap_pyfunction!(p2p_peer_addr_is_dialable, m)?)?;
     Ok(())
+}
+
+#[cfg(test)]
+mod cgnat_classification_tests {
+    use super::p2p_ip_is_public_inner;
+
+    /// Invariant: 100.64.0.0/10 (RFC 6598 CGNAT) is never classified as a public peer address.
+    /// Neighbours 100.0.0.0/10 and 100.128.0.0/9 remain public.
+    #[test]
+    fn cgnat_100_64_slash_10_is_not_public() {
+        assert!(!p2p_ip_is_public_inner("100.64.0.1"));
+        assert!(!p2p_ip_is_public_inner("100.100.0.1"));
+        assert!(!p2p_ip_is_public_inner("100.127.255.254"));
+        assert!(p2p_ip_is_public_inner("100.63.255.254"));
+        assert!(p2p_ip_is_public_inner("100.128.0.1"));
+        assert!(p2p_ip_is_public_inner("8.8.8.8"));
+    }
 }
