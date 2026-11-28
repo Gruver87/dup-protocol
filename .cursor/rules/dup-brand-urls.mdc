@@ -18,8 +18,9 @@ alwaysApply: true
 |------|-----|
 | Industrial pin | https://github.com/Gruver87/dup-protocol |
 | R&D / experimental | https://github.com/Gruver87/dup-protocol-experimental |
+| Presenter (standalone product, separate from the L1 repos) | https://github.com/Gruver87/dup-presenter |
 
-In markdown / CITATION / About / badges / clone instructions / `gh` commands: **only** `Gruver87/dup-protocol` and `Gruver87/dup-protocol-experimental`.
+In markdown / CITATION / About / badges / clone instructions / `gh` commands: **only** `Gruver87/dup-protocol`, `Gruver87/dup-protocol-experimental` and `Gruver87/dup-presenter`.
 
 ## FORBIDDEN in new edits (old names)
 
@@ -45,4 +46,5 @@ Historical mention is OK only as *formerly …* next to the new URL.
 ```text
 pin origin     → https://github.com/Gruver87/dup-protocol.git
 experimental   → https://github.com/Gruver87/dup-protocol-experimental.git
+presenter      → https://github.com/Gruver87/dup-presenter.git
 ```
