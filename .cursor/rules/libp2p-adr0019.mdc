@@ -1,12 +1,12 @@
 ---
-description: ADR 0019 libp2p — verify slice on disk; TCP+TLS default; hard verify before claiming done
+description: ADR 0019/0020 libp2p — verify slice on disk; pin mesh = libp2p (ADR 0020), TCP+TLS = freeze tag/alternate; hard verify before claiming done
 globs: scripts/**/*libp2p*,docs/adr/0019*,docs/adr/0018*,network/transport/libp2p*/**,native/**/*libp2p*
 alwaysApply: false
 ---
 
 # libp2p (ADR 0019)
 
-TCP+TLS remains the industrial default. libp2p is opt-in `FEATURE_LIBP2P` / `feature_libp2p=false` in prod JSON. Experimental sandbox only — never flip audit-pin / `v1.3.1339-tip-v2-industrial`.
+ADR 0020 (Accepted): the pin working-tip prod 3-node mesh uses rust-libp2p (`feature_libp2p=true`, `p2p_tls_enabled=false`). TCP+TLS remains the alternate profile (`feature_libp2p=false`, `p2p_tls_enabled=true`) and the freeze tag `v1.3.1339-tip-v2-industrial`, whose evidence stays TCP+TLS and must not be relabeled. A libp2p pin PASS needs its own 48h pack on the exact pin commit.
 
 ## Slice claims
 

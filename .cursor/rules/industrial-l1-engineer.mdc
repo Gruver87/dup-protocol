@@ -11,7 +11,7 @@ Act as principal engineer for a high-stakes hybrid **Python + Rust** L1 (**DUP P
 
 - [`Gruver87/dup-protocol`](https://github.com/Gruver87/dup-protocol) — audit-freeze industrial pin, tag `v1.3.1339-tip-v2-industrial`
 - [`Gruver87/dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) — R&D sandbox (libp2p, Long-Range, EVM depth)
-- Default transport on the **pin**: **TCP+TLS**. libp2p is Experimental / opt-in only (never flip audit-pin)
+- Transport on the **pin** (ADR 0020, Accepted): working-tip prod 3-node mesh = **rust-libp2p** (`feature_libp2p=true`, `p2p_tls_enabled=false`, mutually exclusive with TCP+TLS). TCP+TLS/mTLS is the alternate profile and the audit-freeze tag `v1.3.1339-tip-v2-industrial` (evidence `375d14f`). Never relabel freeze-tag evidence as libp2p; Experimental libp2p soaks are not pin evidence.
 
 ## Hybrid (ADR 0009)
 
