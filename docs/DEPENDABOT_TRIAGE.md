@@ -1,7 +1,16 @@
 # Dependabot triage (industrial harden)
 
-**Updated:** 2026-11-18  
+**Updated:** 2026-12-12  
 **Rule:** no kitchen-sink merges — only bumps that keep CI green and reduce risk.
+
+## Closed on pin (2026-12-12) — Security checks cargo-audit (advisory DB drift)
+
+| Item | Action |
+|------|--------|
+| `RUSTSEC-2026-0649/0650/0659` serde_json | Bumped **1.0.150 → 1.0.157** in `abs_native` + `rust_bridge` locks |
+| `RUSTSEC-2026-0626` snow | Bumped **0.9.6 → 0.9.7** in `abs_native` (Noise path) |
+| `RUSTSEC-2026-0620` curve25519-dalek | Scoped ignore (AVX-512 backend only; libp2p-noise pins `^4.1.2`, patch needs ≥5.1.0) |
+| runners | Remaining `ubuntu-latest` → **ubuntu-24.04** (rocksdb-sys / image drift) |
 
 ## Closed on pin (2026-11-18) — Security checks cargo-audit
 
