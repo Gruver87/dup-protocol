@@ -53,6 +53,8 @@ pip install -r requirements.txt && cp .env.example .env
 | **Linux / macOS** | `make build` | `make test-quick` | `python main.py` |
 | **Windows** | `.\scripts\build_native.ps1` | `.\scripts\verify_project.ps1` | `python main.py` |
 
+CI mesh / Rust strict gates run on **Linux** (ubuntu). Local solo + `make build` / PowerShell native scripts cover Windows and macOS developer machines; prod Docker mesh is the supported multi-node path.
+
 Explorer: http://localhost:8080 · Prod mesh (chain ID **778888**): `make mesh-up` or `.\scripts\docker_prod_3node.ps1`
 
 ---
