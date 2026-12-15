@@ -6,10 +6,12 @@
 
 # DUP Protocol — industrial pin (DUP Labs)
 
+> **R&D Archive & Engineering Reference. Not a public mainnet. Not a listed asset.**
+
 ![DUP Protocol — industrial pin](docs/assets/repo-banner.svg)
 
 **Brand:** [DUP Labs](docs/BRAND.md) · **DUP Protocol** · author Uladzimir Dabranski (D.U.P.).  
-**Python orchestrates. Rust owns the hot path.** Local prod-profile L1 mesh with evidence you can re-run — **not** a launched public mainnet.  
+**Python orchestrates. Rust owns the hot path.** Local prod-profile L1 mesh with reproducible evidence packs — engineering reference, not a launched public mainnet.  
 Former name: Absolute Blockchain Ultimate Hybrid (same pin; repo renamed to [`dup-protocol`](https://github.com/Gruver87/dup-protocol)).
 
 Canonical docs language is **English**. If GitHub shows a translation, open **View original**.
@@ -19,15 +21,10 @@ Canonical docs language is **English**. If GitHub shows a translation, open **Vi
 [![Tests CI](https://github.com/Gruver87/dup-protocol/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/Gruver87/dup-protocol/actions/workflows/test.yml)
 [![Docker CI](https://github.com/Gruver87/dup-protocol/actions/workflows/docker-prod-image.yml/badge.svg?branch=master)](https://github.com/Gruver87/dup-protocol/actions/workflows/docker-prod-image.yml)
 [![Security checks](https://github.com/Gruver87/dup-protocol/actions/workflows/security-audit.yml/badge.svg?branch=master)](https://github.com/Gruver87/dup-protocol/actions/workflows/security-audit.yml)
-[![Community health](https://img.shields.io/badge/community%20health-100%25-brightgreen)](https://github.com/Gruver87/dup-protocol#docs-map)
 
-> **Industrial pin:** [`v1.3.1339-tip-v2-industrial`](https://github.com/Gruver87/dup-protocol/releases/tag/v1.3.1339-tip-v2-industrial) is historical **TCP+TLS** tip-v2 48h **PASS** ([`375d14f`](docs/evidence/runs/375d14f/)). Working-tip **rust-libp2p** STRICT 48h **PASS** (clean commit) is [`pin-libp2p-strict-48h`](docs/evidence/runs/pin-libp2p-strict-48h/) (2026-10-18–20, `c5ac635c`, `git_dirty=false`) · tag [`v1.3.1340-libp2p-industrial-mesh`](https://github.com/Gruver87/dup-protocol/releases/tag/v1.3.1340-libp2p-industrial-mesh). Phase 3–4 binder **READY**. External firm audit **still pending**. Not a public mainnet.  
-> **Showcase:** [SHOWCASE](docs/SHOWCASE.md) · [FAQ](docs/FAQ.md) · [ONE_PAGER](docs/ONE_PAGER.md) / [RU](docs/ONE_PAGER_RU.md) · pin demo → [DEMO_RUNBOOK_PIN](docs/DEMO_RUNBOOK_PIN.md) · [FUND_AUDIT_PREP](docs/FUND_AUDIT_PREP.md) · [FUND_READINESS](docs/FUND_READINESS.md) · [VISION](docs/VISION.md) · [EVIDENCE_MATRIX](docs/EVIDENCE_MATRIX.md)
+**Engineering pins:** historical TCP+TLS tip-v2 soak [`375d14f`](docs/evidence/runs/375d14f/) · tag [`v1.3.1339-tip-v2-industrial`](https://github.com/Gruver87/dup-protocol/releases/tag/v1.3.1339-tip-v2-industrial); working-tip rust-libp2p STRICT soak [`pin-libp2p-strict-48h`](docs/evidence/runs/pin-libp2p-strict-48h/) · tag [`v1.3.1340-libp2p-industrial-mesh`](https://github.com/Gruver87/dup-protocol/releases/tag/v1.3.1340-libp2p-industrial-mesh). External firm audit still pending. Evidence matrix: [EVIDENCE_MATRIX](docs/EVIDENCE_MATRIX.md). ADRs: [docs/adr/](docs/adr/) (22).
 
-**Funds / ПВТ (pin):** [PVT_HTP_SHOW_PACK_RU](docs/PVT_HTP_SHOW_PACK_RU.md) · [FUND_AUDIT_PREP](docs/FUND_AUDIT_PREP.md) · [DILIGENCE_BRIEF](docs/DILIGENCE_BRIEF.md) · [ONE_PAGER_RU](docs/ONE_PAGER_RU.md) · [SHOWCASE](docs/SHOWCASE.md).  
-**R&D sibling pack (not pin evidence):** [Exp SHOWCASE](https://github.com/Gruver87/dup-protocol-experimental/blob/main/docs/SHOWCASE.md).
-
-**Sibling R&D (not this freeze):** [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) — Phases **1–5 closed** + STRICT packs. Working-tip pin mesh is **ADR 0020 rust-libp2p**; freeze tag soak is **TCP+TLS**. Experimental soaks are not pin evidence. Pin libp2p STRICT **2026-10-18–20** is **PASS** (`hard_fails=0`, `warn_lines=0`, pack [`pin-libp2p-strict-48h`](docs/evidence/runs/pin-libp2p-strict-48h/), git `c5ac635c` clean) · tagged [`v1.3.1340-libp2p-industrial-mesh`](https://github.com/Gruver87/dup-protocol/releases/tag/v1.3.1340-libp2p-industrial-mesh). Not public mainnet. Prior dirty window 2026-10-15–17 is archived under [`pin-libp2p-strict-48h-dirty-c1c281f`](docs/evidence/runs/pin-libp2p-strict-48h-dirty-c1c281f/). The 2026-10-08 window is **VOID** and the 2026-10-11 window stopped short after 44.2h (not PASS). Another soak is not required.
+**Sibling R&D:** [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) (not pin evidence). Diligence / ПВТ / fund packs → [`docs/ARCHIVE.md`](docs/ARCHIVE.md).
 
 ---
 
@@ -37,9 +34,9 @@ Canonical docs language is **English**. If GitHub shows a translation, open **Vi
 |----------|------------|
 | **First visit / recruiter / non-specialist** | [FOR_EVERYONE](docs/FOR_EVERYONE.md) · [RU](docs/FOR_EVERYONE_RU.md) |
 | **External auditors / firms** | [AUDIT_ENGAGEMENT_BRIEF](docs/AUDIT_ENGAGEMENT_BRIEF.md) → [AUDIT_SCOPE](docs/AUDIT_SCOPE.md) → [EVIDENCE_MATRIX](docs/EVIDENCE_MATRIX.md) → `.\scripts\export_audit_pack.ps1` |
-| **Grant officers / diligence / ПВТ** | [PVT_HTP_SHOW_PACK_RU](docs/PVT_HTP_SHOW_PACK_RU.md) · [FUND_AUDIT_PREP](docs/FUND_AUDIT_PREP.md) · [SHOWCASE](docs/SHOWCASE.md) · [FAQ](docs/FAQ.md) · [FUND_READINESS](docs/FUND_READINESS.md) · tip-v2 [375d14f](docs/evidence/runs/375d14f/) · libp2p [pin-libp2p-strict-48h](docs/evidence/runs/pin-libp2p-strict-48h/) · [MAINNET_GAP_ANALYSIS](docs/MAINNET_GAP_ANALYSIS.md) |
 | **Architects / principals** | [VISION](docs/VISION.md) → [AT_A_GLANCE](docs/AT_A_GLANCE.md) → mermaid below → [docs/adr/](docs/adr/) (0001–0012, 0014–0022; 0013 unused) |
 | **Operators** | [Start in 60 seconds](#start-in-60-seconds) · `.\scripts\verify_project.ps1` · dual pin+Exp `.\scripts\verify_dup_both.ps1 -Mode Standard` · prod mesh `.\scripts\docker_prod_3node.ps1` |
+| **Diligence / grants / ПВТ** | [`docs/ARCHIVE.md`](docs/ARCHIVE.md) |
 
 ---
 
