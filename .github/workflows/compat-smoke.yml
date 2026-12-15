@@ -1,6 +1,7 @@
-name: Compat smoke (Win/macOS)
+name: Compat smoke (Windows)
 
 # Lean import/smoke only — full mesh + Rust strict stay on Linux `test.yml`.
+# macOS omitted: Actions queue/cancel noise; Linux+Windows cover the gate.
 on:
   push:
     branches: [main, master]
@@ -14,12 +15,10 @@ jobs:
   smoke:
     name: smoke (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
-    # macOS is advisory: runner queue flakes must not block ship.
-    continue-on-error: ${{ startsWith(matrix.os, 'macos') }}
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-latest]
+        os: [windows-latest]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
