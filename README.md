@@ -6,6 +6,8 @@
 
 # DUP Protocol — R&D archive
 
+**English** · [Русский](README.ru.md)
+
 > **This is an R&D archive. Not a public mainnet. Not audited. Not a commercial product. Not a listed asset.**
 
 ![DUP Protocol — industrial pin](docs/assets/repo-banner.svg)
@@ -23,20 +25,20 @@ Former name: Absolute Blockchain Ultimate Hybrid — same pin; repo [`dup-protoc
 
 **Pins:** TCP+TLS tip-v2 soak [`375d14f`](docs/evidence/runs/375d14f/) · tag [`v1.3.1339-tip-v2-industrial`](https://github.com/Gruver87/dup-protocol/releases/tag/v1.3.1339-tip-v2-industrial); rust-libp2p STRICT [`pin-libp2p-strict-48h`](docs/evidence/runs/pin-libp2p-strict-48h/) · tag [`v1.3.1340-libp2p-industrial-mesh`](https://github.com/Gruver87/dup-protocol/releases/tag/v1.3.1340-libp2p-industrial-mesh). External firm audit pending. Matrix: [EVIDENCE_MATRIX](docs/EVIDENCE_MATRIX.md) · ADRs: [docs/adr/](docs/adr/) (22).
 
-Sibling R&D (not pin evidence): [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental). Diligence / grants / ПВТ → [`docs/ARCHIVE.md`](docs/ARCHIVE.md).
+Sibling R&D (not pin evidence): [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental). Diligence / grants / HTP → [`docs/ARCHIVE.md`](docs/ARCHIVE.md).
 
-## Что это
+## What this is
 
-- L1-цепочка Python + Rust с локальным 3-node mesh и воспроизводимыми evidence packs.
-- ADR-дисциплина (0001–0012, 0014–0022; 0013 unused).
-- Soak / phase packs under [`docs/evidence/`](docs/evidence/) — PASS только со ссылкой на артефакт.
+- An L1 chain in Python + Rust, with a local 3-node mesh and reproducible evidence packs.
+- ADR discipline (0001–0012, 0014–0022; 0013 unused).
+- Soak / phase packs under [`docs/evidence/`](docs/evidence/) — PASS only with a link to the artifact.
 
-## Чего НЕ делает
+## What this is not
 
-- Не публичный mainnet.
-- Не внешний firm audit PDF.
-- Не листингованный ABS.
-- Не коммерческий SaaS-продукт.
+- Not a public mainnet.
+- Not an external firm audit PDF.
+- Not a listed ABS token.
+- Not a commercial SaaS product.
 
 ## Proven vs not
 
@@ -107,11 +109,11 @@ pip install -r requirements.txt && cp .env.example .env
 
 Prod mesh explorers: `18180` / `18181` / `18182`. Bridge **OFF**. Full commands: [COMMANDS_REFERENCE](docs/COMMANDS_REFERENCE.md). Architecture: [ARCHITECTURE](docs/ARCHITECTURE.md).
 
-## Документация
+## Documentation
 
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) · [`docs/adr/`](docs/adr/) · [`docs/evidence/`](docs/evidence/)
 - [`docs/EVIDENCE_MATRIX.md`](docs/EVIDENCE_MATRIX.md) · [`docs/LIMITS.md`](docs/LIMITS.md)
-- [`docs/ARCHIVE.md`](docs/ARCHIVE.md) — grant / diligence / ПВТ / audience map
+- [`docs/ARCHIVE.md`](docs/ARCHIVE.md) — grant / diligence / HTP / audience map
 - [`docs/FOR_EVERYONE.md`](docs/FOR_EVERYONE.md) · [RU](docs/FOR_EVERYONE_RU.md)
 
 ## License
